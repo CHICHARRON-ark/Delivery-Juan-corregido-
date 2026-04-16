@@ -1,0 +1,40 @@
+/*
+  Variante B - Overrides específicos
+  Tema oscuro con acentos violeta/púrpura
+*/
+
+body[data-ab-variant="b"] {
+  --accent: #8b5cf6;
+  --accent-hover: #7c3aed;
+  --accent-glow: rgba(139, 92, 246, 0.25);
+}
+
+body[data-ab-variant="b"] .progress-bar {
+  background: linear-gradient(90deg, #8b5cf6, #c084fc);
+}
+
+body[data-ab-variant="b"] .btn-mini {
+  background: var(--accent);
+}
+
+body[data-ab-variant="b"] .btn-mini:hover {
+  background: var(--accent-hover);
+}
+
+body[data-ab-variant="b"] .cart-float {
+  background: linear-gradient(135deg, var(--accent) 0%, #7c3aed 100%);
+}
+
+body[data-ab-variant="b"] .btn-main {
+  background: linear-gradient(135deg, var(--accent) 0%, #7c3aed 100%);
+}
+
+body[data-ab-variant="b"] .plato-precio,
+body[data-ab-variant="b"] .resumen-precio {
+  color: var(--accent);
+}
+
+body[data-ab-variant="b"] .card-rest:hover,
+body[data-ab-variant="b"] .plato-row:hover {
+  border-color: var(--accent);
+}
